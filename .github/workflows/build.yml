@@ -1,0 +1,44 @@
+name: Build Mr.X Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      use_tts:
+        description: "Generate suara VO Indonesia otomatis (Edge TTS)"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Ambil kode repo
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Pasang FFmpeg, Font, dan Library Python
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation
+          pip install --quiet pillow edge-tts
+
+      - name: Render Video Utama + Short
+        env:
+          USE_TTS: ${{ inputs.use_tts == false && 'false' || 'true' }}
+        run: python render.py
+
+      - name: Simpan hasil sementara (Artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: mrx-video-output
+          path: output/*.mp4
+          retention-days: 3
