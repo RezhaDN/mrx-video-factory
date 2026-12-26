@@ -42,7 +42,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-liberation
-          pip install --quiet pillow edge-tts
+          pip install --quiet pillow edge-tts requests
 
       - name: 1. Generate Naskah, Shot List & Prompts
         env:
@@ -72,6 +72,12 @@ jobs:
             output/image_prompts.txt
             naskah.json
           retention-days: 3
+
+      - name: 4. Kirim Hasil & Tombol Kontrol ke Telegram
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+        run: python send_telegram.py
 
       - name: Catat tema yang sudah dipakai ke history.json
         run: |
