@@ -1,0 +1,114 @@
+{
+  "watermark": "Mr.X",
+  "voice": "id-ID-ArdiNeural",
+  "voice_rate": "-4%",
+  "shots": [
+    {
+      "id": "S01",
+      "image": "assets/S01.jpg",
+      "narration": "Pagi itu di warung kopi desa, bunyi knalpot motor tua Leo selalu disambut tawa yang sama.",
+      "duration": 7.0,
+      "motion": "zoom_out",
+      "transition_out": "crossfade",
+      "callout": "7 TAHUN LALU",
+      "callout_start": 1.2
+    },
+    {
+      "id": "S02",
+      "image": "assets/S02.jpg",
+      "narration": "Dua tetangga di bangku kayu saling melirik, menunjuk karung dagangan Leo tanpa sedikit pun sungkan.",
+      "duration": 6.5,
+      "motion": "zoom_in",
+      "transition_out": "crossfade"
+    },
+    {
+      "id": "S03",
+      "image": "assets/S03.jpg",
+      "narration": "Di seberang jalan, mobil putih mengilap milik Joko baru saja datang dari dealer.",
+      "duration": 6.0,
+      "motion": "pan_left",
+      "transition_out": "crossfade"
+    },
+    {
+      "id": "S04",
+      "split": {
+        "image_left": "assets/S04_left.jpg",
+        "image_right": "assets/S04_right.jpg",
+        "divider": "solid"
+      },
+      "narration": "Di mata kampung, sukses tampak di garasi; sementara kerja Leo dianggap sekadar bertahan hidup.",
+      "duration": 7.0,
+      "motion": "zoom_in",
+      "transition_out": "crossfade",
+      "callout": "BEDA PENAMPILAN"
+    },
+    {
+      "id": "S05",
+      "image": "assets/S05.jpg",
+      "narration": "Padahal malam itu di meja kayu sempit, Leo mulai menghitung modal awal tiga juta setengah.",
+      "duration": 7.0,
+      "motion": "zoom_in",
+      "transition_out": "crossfade",
+      "infographic": {
+        "type": "counter",
+        "label": "MODAL AWAL",
+        "prefix": "Rp",
+        "start_val": 0,
+        "end_val": 3500000
+      }
+    },
+    {
+      "id": "S06",
+      "image": "assets/S06.jpg",
+      "narration": "Enam bulan berjalan, laba bersih usahanya melonjak dari delapan ratus ribu ke empat setengah juta.",
+      "duration": 7.5,
+      "motion": "zoom_out",
+      "transition_out": "crossfade",
+      "infographic": {
+        "type": "bar_chart",
+        "title": "LABA BERSIH BULANAN",
+        "bars": [
+          {
+            "label": "BULAN 1",
+            "value": 800000,
+            "display": "Rp800.000",
+            "color": "yellow"
+          },
+          {
+            "label": "BULAN 6",
+            "value": 4500000,
+            "display": "Rp4.500.000",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S07",
+      "image": "assets/S07.jpg",
+      "narration": "Joko tidak pernah menyangka, tujuh tahun lagi ia sendiri yang duduk canggung di depan Leo.",
+      "duration": 6.5,
+      "motion": "pan_right",
+      "transition_out": "fade_to_black"
+    },
+    {
+      "id": "S08",
+      "image": "assets/S08.jpg",
+      "narration": "Semuanya dimulai sebelum fajar, saat Leo memilih menelan ejekan dan bekerja dalam diam.",
+      "duration": 6.5,
+      "motion": "zoom_in",
+      "transition_out": "fade_to_black",
+      "callout": "BABAK 1: TITIK AWAL",
+      "callout_start": 0.8
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short_1",
+      "start_shot": "S01",
+      "end_shot": "S06",
+      "hook": "DIHINA SATU WARUNG\nGARA-GARA MOTOR TUA",
+      "cta": "Tonton cerita penuhnya di kanal Mr.X"
+    }
+  ]
+}
